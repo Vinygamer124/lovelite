@@ -41,6 +41,23 @@
         <item name="android:navigationBarColor">@color/md_surface</item>
         <item name="android:windowLightStatusBar">@bool/light_bars</item>
         <item name="android:windowBackground">@color/md_surface</item>
+        <item name="textAppearanceDisplayLarge">@style/TA.DisplayLarge</item>
+        <item name="textAppearanceDisplayMedium">@style/TA.DisplayMedium</item>
+        <item name="textAppearanceDisplaySmall">@style/TA.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TA.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TA.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TA.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TA.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TA.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TA.TitleSmall</item>
+        <item name="textAppearanceLabelLarge">@style/TA.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TA.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TA.LabelSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TA.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TA.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TA.BodySmall</item>
+        <item name="android:fontFamily">@font/sf_pro</item>
+        <item name="fontFamily">@font/sf_pro</item>
         <item name="android:textColorPrimary">@color/md_on_surface</item>
     </style>
 </resources>

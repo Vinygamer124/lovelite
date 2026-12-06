@@ -9,7 +9,7 @@
             <ImageView android:id="@+id/w_av_b" android:layout_width="28dp" android:layout_height="28dp" android:layout_marginLeft="-8dp" android:contentDescription="@null" android:src="@drawable/w_avatar_ph"/>
         </LinearLayout>
         <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
-        <TextView android:id="@+id/w_days" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:maxLines="1"
+        <TextView android:id="@+id/w_days" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/sf_pro_semibold" android:includeFontPadding="false" android:maxLines="1"
             android:text="128" android:textColor="@color/w_ink" android:textSize="34sp"/>
         <TextView android:id="@+id/w_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1"
             android:text="@string/days_together" android:textColor="@color/w_soft" android:textSize="12sp"/>

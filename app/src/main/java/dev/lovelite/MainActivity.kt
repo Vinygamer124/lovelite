@@ -40,6 +40,7 @@ class MainActivity : BaseActivity() {
         findViewById<View>(R.id.btn_info).setOnClickListener { startActivity(Intent(this, InfoActivity::class.java)) }
         findViewById<View>(R.id.btn_photo).setOnClickListener { pickImage(REQ_BG) }
         findViewById<View>(R.id.btn_diary).setOnClickListener { startActivity(Intent(this, DiaryActivity::class.java)) }
+        findViewById<View>(R.id.btn_share_card).setOnClickListener { startActivity(Intent(this, ShareActivity::class.java)) }
         findViewById<View>(R.id.col_a).setOnClickListener { pickImage(REQ_AV) }
         findViewById<View>(R.id.col_b).setOnClickListener { pickImage(REQ_AV + 1) }
         findViewById<View>(R.id.btn_checkin).setOnClickListener { checkIn() }

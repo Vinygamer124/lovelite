@@ -133,4 +133,14 @@
         <item>T7</item>
         <item>CN</item>
     </string-array>
+    <string name="share_title">Ảnh chuyện tình</string>
+    <string name="share_style">Kiểu thẻ</string>
+    <string name="share_streak">Hiện chuỗi 🔥</string>
+    <string name="btn_save_image">Lưu ảnh</string>
+    <string name="btn_share">Chia sẻ</string>
+    <string name="btn_share_card">Chia sẻ ảnh chuyện tình</string>
+    <string name="saved_gallery">Đã lưu ảnh</string>
+    <string name="card_streak">%1$d ngày liên tiếp</string>
+    <string name="card_footer">Ngày Yêu Lite ♥</string>
+    <string name="share_text">Chúng mình đã bên nhau được bao nhiêu ngày rồi nè ♥</string>
 </resources>

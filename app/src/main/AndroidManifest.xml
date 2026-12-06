@@ -22,7 +22,17 @@
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ShareActivity" android:exported="false" />
         <activity android:name=".LockActivity" android:exported="false" />
+
+        <!-- Chia sẻ ảnh chuyện tình qua file tạm trong cache (không cần quyền lưu trữ). -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths" />
+        </provider>
 
         <receiver android:name=".WideWidget" android:exported="true" android:label="@string/widget_wide">
             <intent-filter>

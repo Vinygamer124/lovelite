@@ -148,4 +148,14 @@
         <item>S</item>
         <item>S</item>
     </string-array>
+    <string name="share_title">Love story card</string>
+    <string name="share_style">Card style</string>
+    <string name="share_streak">Show 🔥 streak</string>
+    <string name="btn_save_image">Save image</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_share_card">Share our love story card</string>
+    <string name="saved_gallery">Image saved</string>
+    <string name="card_streak">%1$d-day streak</string>
+    <string name="card_footer">Love Days Lite ♥</string>
+    <string name="share_text">Look how many days we have been together ♥</string>
 </resources>
