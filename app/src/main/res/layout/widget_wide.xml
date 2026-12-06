@@ -1,31 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_bg">
-    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null" android:scaleType="fitXY"/>
-    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical" android:padding="10dp">
-        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal">
-            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
-                <ImageView android:id="@+id/w_av_a" android:layout_width="46dp" android:layout_height="46dp" android:contentDescription="@null"/>
-                <TextView android:id="@+id/w_name_a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:maxWidth="110dp"
-                    android:shadowColor="#80000000" android:shadowDy="1" android:shadowRadius="3" android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold"/>
-                <TextView android:id="@+id/w_meta_a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:maxWidth="110dp"
-                    android:shadowColor="#80000000" android:shadowDy="1" android:shadowRadius="3" android:textColor="#FFE4EC" android:textSize="10sp"/>
-            </LinearLayout>
-            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.1" android:gravity="center_horizontal" android:orientation="vertical">
-                <TextView android:id="@+id/w_days" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-light" android:includeFontPadding="false"
-                    android:shadowColor="#80000000" android:shadowDy="2" android:shadowRadius="6" android:textColor="#FFFFFF" android:textSize="40sp"/>
-                <TextView android:id="@+id/w_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1"
-                    android:shadowColor="#80000000" android:shadowDy="1" android:shadowRadius="3" android:textColor="#FFFFFF" android:textSize="12sp"/>
-            </LinearLayout>
-            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
-                <ImageView android:id="@+id/w_av_b" android:layout_width="46dp" android:layout_height="46dp" android:contentDescription="@null"/>
-                <TextView android:id="@+id/w_name_b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:maxWidth="110dp"
-                    android:shadowColor="#80000000" android:shadowDy="1" android:shadowRadius="3" android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold"/>
-                <TextView android:id="@+id/w_meta_b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:maxWidth="110dp"
-                    android:shadowColor="#80000000" android:shadowDy="1" android:shadowRadius="3" android:textColor="#FFE4EC" android:textSize="10sp"/>
-            </LinearLayout>
+    android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/w_bg_tonal">
+    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null" android:scaleType="fitXY" android:visibility="gone"/>
+    <ImageView android:id="@+id/w_deco" android:layout_width="120dp" android:layout_height="120dp" android:layout_gravity="bottom|end" android:layout_marginBottom="-22dp" android:layout_marginRight="-16dp" android:contentDescription="@null" android:scaleType="fitCenter"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="0.9" android:gravity="center_vertical" android:orientation="vertical">
+            <TextView android:id="@+id/w_days" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:maxLines="1"
+                android:text="128" android:textColor="@color/w_ink" android:textSize="44sp"/>
+            <TextView android:id="@+id/w_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1"
+                android:text="@string/days_together" android:textColor="@color/w_soft" android:textSize="12sp"/>
+            <TextView android:id="@+id/w_since" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:ellipsize="end" android:maxLines="1"
+                android:text="14/02/2024" android:textColor="@color/w_accent" android:textSize="11sp"/>
         </LinearLayout>
-        <TextView android:id="@+id/w_msg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:ellipsize="end" android:gravity="center" android:maxLines="2"
-            android:shadowColor="#80000000" android:shadowDy="1" android:shadowRadius="3" android:textColor="#FFFFFF" android:textSize="11sp"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_weight="1.3" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <ImageView android:id="@+id/w_av_a" android:layout_width="30dp" android:layout_height="30dp" android:contentDescription="@null" android:src="@drawable/w_avatar_ph"/>
+                <ImageView android:id="@+id/w_av_b" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="-8dp" android:contentDescription="@null" android:src="@drawable/w_avatar_ph"/>
+                <TextView android:id="@+id/w_names" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_weight="1" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:maxLines="1"
+                    android:text="Lan &amp; Minh" android:textColor="@color/w_ink" android:textSize="14sp"/>
+            </LinearLayout>
+            <TextView android:id="@+id/w_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:ellipsize="end" android:maxLines="1"
+                android:text="24 · Sư Tử ♥ 23 · Song Ngư" android:textColor="@color/w_soft" android:textSize="10sp"/>
+            <TextView android:id="@+id/w_msg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:ellipsize="end" android:maxLines="2"
+                android:text="@string/preview_msg" android:textColor="@color/w_ink" android:textSize="12sp"/>
+        </LinearLayout>
     </LinearLayout>
 </FrameLayout>

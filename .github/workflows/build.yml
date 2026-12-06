@@ -12,7 +12,13 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v3
         with: { gradle-version: "8.7" }
+      # Ký bằng app/lovelite.jks (chữ ký cố định). Nếu có GitHub Secrets LOVELITE_* thì dùng khoá trong Secrets.
       - run: gradle :app:assembleRelease --no-daemon
+        env:
+          LOVELITE_KEYSTORE: ${{ secrets.LOVELITE_KEYSTORE_PATH }}
+          LOVELITE_STORE_PASSWORD: ${{ secrets.LOVELITE_STORE_PASSWORD }}
+          LOVELITE_KEY_ALIAS: ${{ secrets.LOVELITE_KEY_ALIAS }}
+          LOVELITE_KEY_PASSWORD: ${{ secrets.LOVELITE_KEY_PASSWORD }}
       - uses: actions/upload-artifact@v4
         with:
           name: LoveLite-apk

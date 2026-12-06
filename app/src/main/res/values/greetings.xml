@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streak_title">🔥 Chuỗi %1$d ngày</string>
+    <string name="sp_streak_title">🔥 Mốc chuỗi %1$d ngày!</string>
+    <string name="streak_ms_7">🔥 Tròn 1 tuần liên tiếp! Ngọn lửa đã thật sự bén rồi, giữ thêm một tuần nữa nhé.</string>
+    <string name="streak_ms_30">🔥 Tròn 30 ngày liên tiếp, cả một tháng không bỏ lỡ! Quá đỉnh luôn 🏆</string>
+    <string name="streak_ms_100">🔥 100 ngày liên tiếp! Ít ai làm được như bạn. Tình yêu này thật đẹp 💯</string>
+    <string name="streak_ms_365">🔥 Một năm liên tục không ngắt quãng! Ngọn lửa này bất diệt rồi 👑</string>
+    <string name="hol_valentine_t">Valentine ngọt ngào 💘</string>
+    <string name="hol_valentine">Chúc mừng Valentine! Hôm nay là ngày để %1$s biết bạn yêu nhiều đến mức nào 🌹</string>
+    <string name="hol_white_t">Valentine Trắng 🤍</string>
+    <string name="hol_white">Valentine Trắng: đáp lại một món quà, một lời yêu thương dành cho %1$s nhé 🍫</string>
+    <string name="hol_women_intl_t">Quốc tế Phụ nữ 🌷</string>
+    <string name="hol_women_vn_t">Ngày Phụ nữ Việt Nam 💐</string>
+    <string name="hol_women_partner">Chúc mừng ngày %2$s! Một bông hoa và một lời cảm ơn dành cho %1$s sẽ làm cả ngày thêm đẹp 🌷</string>
+    <string name="hol_women_self">Chúc mừng ngày %2$s! Hôm nay bạn xứng đáng được yêu thương và nuông chiều thật nhiều 💐</string>
+    <string name="hol_xmas_eve_t">Đêm Giáng sinh 🎄</string>
+    <string name="hol_xmas_eve">Đêm Noel rồi! Cùng %1$s đi dạo phố, ngắm đèn và uống thứ gì đó thật ấm nhé 🎄</string>
+    <string name="hol_xmas_t">Giáng sinh an lành 🎅</string>
+    <string name="hol_xmas">Merry Christmas! Cảm ơn vì đã là món quà đẹp nhất của nhau mỗi năm 🎁</string>
+    <string name="hol_nye_t">Đêm giao thừa dương lịch 🎆</string>
+    <string name="hol_nye">Năm sắp qua rồi, cảm ơn %1$s đã cùng bạn đi hết một năm. Sang năm mình tiếp tục nhé 🥂</string>
+    <string name="hol_newyear_t">Chúc mừng năm mới ✨</string>
+    <string name="hol_newyear">Năm mới vui vẻ! Chúc bạn và %1$s thật nhiều sức khoẻ, bình yên và yêu thương 🎊</string>
+    <string name="hol_tet_t">Chúc mừng năm mới 🧧</string>
+    <string name="hol_tet">Chúc mừng năm mới! Chúc bạn và %1$s một năm an khang, vạn sự như ý và bên nhau thật lâu 🧧</string>
+    <string name="sp_days_520">Ngày thứ 520 bên nhau! Con số này nghe giống “tớ yêu cậu” trong tiếng Trung đấy 💕</string>
+    <string name="sp_days_1314">Ngày thứ 1314! Trong tiếng Trung, con số này có nghĩa là “trọn đời trọn kiếp” 💍</string>
+    <string name="sp_tomorrow">Ngày mai tròn %1$d ngày bên nhau! Chuẩn bị một điều nhỏ xinh nào 🎈</string>
+    <string-array name="t_morning">
+        <item>Chào buổi sáng, %1$s! ☀️</item>
+        <item>Buổi sáng tốt lành, %1$s!</item>
+        <item>Sáng rồi, %1$s ơi!</item>
+    </string-array>
+    <string-array name="t_noon">
+        <item>Chào buổi trưa, %1$s!</item>
+        <item>Trưa rồi, %1$s ơi!</item>
+        <item>Buổi trưa vui vẻ, %1$s!</item>
+    </string-array>
+    <string-array name="t_afternoon">
+        <item>Chào buổi chiều, %1$s!</item>
+        <item>Chiều rồi, %1$s ơi!</item>
+        <item>Buổi chiều dịu dàng, %1$s!</item>
+    </string-array>
+    <string-array name="t_evening">
+        <item>Chào buổi tối, %1$s!</item>
+        <item>Tối rồi, %1$s ơi!</item>
+        <item>Buổi tối ấm áp, %1$s!</item>
+    </string-array>
+    <string-array name="t_night">
+        <item>Khuya rồi, ngủ ngon nhé %1$s!</item>
+        <item>Đêm yên bình nhé, %1$s 🌙</item>
+        <item>Còn thức à %1$s?</item>
+    </string-array>
+    <string-array name="daily_msgs">
+        <item>Hôm nay hãy nhắn cho %1$s một câu thật ngọt ngào nhé 💌</item>
+        <item>Yêu là cùng nhau đi qua những ngày bình thường và biến chúng thành đặc biệt.</item>
+        <item>Dành cho %1$s một cái ôm thật chặt hôm nay nhé 🤗</item>
+        <item>Cảm ơn vì đã luôn yêu thương và kiên nhẫn. Hãy nói điều đó với %1$s hôm nay.</item>
+        <item>Đừng quên hỏi %1$s hôm nay có vui không nhé.</item>
+        <item>Mỗi ngày bên %1$s đều là một ngày đáng nhớ.</item>
+        <item>Cùng %1$s làm một điều nhỏ xinh hôm nay: một bữa ăn, một buổi dạo chơi.</item>
+        <item>Tình yêu đẹp nhất là khi hai người cùng nhau trưởng thành.</item>
+        <item>Hôm nay bạn đã nói lời yêu thương với %1$s chưa?</item>
+        <item>Chúc bạn một ngày nhẹ nhàng, và luôn có %1$s ở bên.</item>
+        <item>Một tin nhắn nhỏ cũng đủ làm %1$s mỉm cười cả ngày.</item>
+        <item>Lắng nghe %1$s thật chậm, thật kỹ, đó cũng là một cách yêu.</item>
+        <item>Yêu thương không cần quá lớn lao, chỉ cần đều đặn mỗi ngày.</item>
+        <item>Hôm nay hãy khen %1$s một điều mà bạn thấy đáng yêu nhất.</item>
+        <item>Đi chậm một chút cũng được, miễn là cùng một hướng.</item>
+        <item>Chụp một tấm ảnh chung hôm nay để sau này còn nhớ nhé 📸</item>
+        <item>Có giận nhau cũng được, nhưng nhớ làm hoà trước khi đi ngủ.</item>
+        <item>Ba điều bạn biết ơn ở %1$s hôm nay là gì?</item>
+        <item>Có %1$s, ngày thường cũng trở thành ngày đẹp.</item>
+        <item>Tối nay hãy cùng %1$s có một buổi thư giãn thật nhẹ nhàng nhé.</item>
+        <item>Nhớ uống nước, ăn đủ bữa, và nhắc %1$s làm vậy nữa nhé 💧</item>
+        <item>Mỗi ngày trôi qua là thêm một trang đẹp trong câu chuyện của hai bạn.</item>
+        <item>Bất ngờ nhỏ hôm nay: viết một lời nhắn để nơi %1$s dễ thấy nhất.</item>
+        <item>Cùng %1$s cười thật nhiều hôm nay nhé!</item>
+        <item>Gửi %1$s một bài hát bạn nghĩ đến mỗi khi nhớ nhau 🎧</item>
+        <item>Hôm nay thử nấu một món cho %1$s ăn nhé, dở cũng không sao, vui là được 🍳</item>
+        <item>Nắm tay %1$s thêm vài giây nữa, lâu hơn một chút cũng chẳng sao 🤝</item>
+        <item>Kể cho %1$s nghe điều khiến bạn nhớ nhất về lần đầu gặp nhau nhé.</item>
+        <item>Nghĩ ra một điều nhỏ xíu ở %1$s mà chỉ riêng bạn để ý thấy 💭</item>
+        <item>Đừng đợi dịp đặc biệt. Hôm nay tặng %1$s một bông hoa hay một cái kẹo cũng được 🌷</item>
+        <item>Một cuộc gọi ngắn buổi tối cũng làm cả ngày của %1$s ấm lên 📞</item>
+        <item>Được yêu %1$s là một trong những điều may mắn nhất của bạn đó.</item>
+        <item>Hôm nay thử rủ %1$s đến một quán lạ chưa từng ghé nhé 🍜</item>
+        <item>Cùng nhau lập danh sách những nơi muốn đi. Điểm đến đầu tiên là đâu?</item>
+        <item>Nhắn cho %1$s: “nhớ lắm” rồi chờ xem phản ứng nhé 😚</item>
+        <item>Cảm ơn %1$s vì hôm qua, và cả những hôm trước nữa 💕</item>
+        <item>Ôm %1$s từ phía sau một cái, bất ngờ lắm đó!</item>
+        <item>Tối nay cùng xem lại ảnh cũ của hai bạn, chắc sẽ cười nhiều lắm 📷</item>
+        <item>Khi %1$s mệt, lặng lẽ ngồi cạnh cũng là một cách an ủi.</item>
+        <item>Có điều gì còn lấn cấn thì xin lỗi trước đi. Tình yêu lớn hơn cái tôi 🤍</item>
+        <item>Thử đặt một biệt danh mới cho %1$s xem có đáng yêu không 🐻</item>
+        <item>Cùng đặt một mục tiêu nhỏ cho tháng này: tiết kiệm, tập thể dục hoặc đọc sách.</item>
+        <item>Hôm nay %1$s đã làm điều gì khiến bạn tự hào? Hãy nói cho họ biết.</item>
+        <item>Mua món %1$s thích mà không cần lý do nào cả 🧋</item>
+        <item>Tắt điện thoại nửa tiếng, chỉ nhìn và nói chuyện với %1$s thôi 📵</item>
+        <item>Một nụ hôn lên trán, đơn giản mà ngọt hơn ngàn lời nói.</item>
+        <item>Hai người không cần giống hệt nhau, chỉ cần cùng chọn ở lại bên nhau.</item>
+        <item>Hỏi %1$s xem điều gì khiến họ hạnh phúc nhất tuần này 💞</item>
+        <item>Dậy sớm hơn chút để cùng %1$s ăn sáng, chỉ cần mười phút thôi 🥐</item>
+        <item>Giữ một lời hứa nhỏ cũng là cách yêu thương lớn.</item>
+        <item>Hôm nay đứng cạnh %1$s một lúc, không cần nói gì cả.</item>
+        <item>Gửi %1$s tấm ảnh bạn vừa chụp, kèm dòng “đang nghĩ đến bạn” là đủ ✨</item>
+        <item>Tình yêu bền lâu là những lần chọn nhau lại, mỗi ngày.</item>
+        <item>Thử kể cho %1$s một bí mật nhỏ đáng yêu của bạn 🤫</item>
+        <item>Lên kế hoạch cho một buổi hẹn, dù chỉ là ngồi trà đá vỉa hè 🧊</item>
+        <item>Chúc %1$s hôm nay gặp toàn điều dễ thương. Còn bạn thì đã có %1$s rồi 😌</item>
+        <item>Nói “cảm ơn” và “xin lỗi” đúng lúc là cách giữ lửa bền nhất.</item>
+        <item>Cùng nghe một bài hát, mỗi người một bên tai nghe 🎶</item>
+        <item>Ghi lại một khoảnh khắc hôm nay vào nhật ký của hai bạn 📖</item>
+        <item>Hôm nay yêu thương %1$s nhiều hơn hôm qua một chút, cứ thế mỗi ngày.</item>
+    </string-array>
+    <string-array name="slot_morning">
+        <item>Dậy rồi hả? Nhắn cho %1$s một lời chào buổi sáng nhé ☀️</item>
+        <item>Ngày mới, năng lượng mới. Chúc %1$s và bạn một ngày thật nhẹ nhàng.</item>
+        <item>Uống một cốc nước ấm rồi nhắn “chào buổi sáng” cho %1$s nhé 💧</item>
+        <item>Buổi sáng đẹp nhất là khi vừa mở mắt đã nghĩ đến %1$s.</item>
+        <item>Hôm nay sẽ ổn thôi. Có %1$s ở bên là đủ rồi ☕</item>
+        <item>Chúc %1$s ăn sáng no bụng, làm việc thật vui nhé 🥐</item>
+    </string-array>
+    <string-array name="slot_noon">
+        <item>Đã ăn trưa chưa? Hỏi thăm %1$s một câu nhé 🍚</item>
+        <item>Nghỉ trưa một chút, nhắn cho %1$s vài chữ cũng được.</item>
+        <item>Trưa nắng, nhớ uống nước và nhắc %1$s nữa nhé 🥤</item>
+        <item>Một tin nhắn giữa trưa làm cả buổi chiều vui hơn.</item>
+        <item>Ăn đủ bữa thì mới có sức mà yêu thương tiếp nhé 😋</item>
+    </string-array>
+    <string-array name="slot_afternoon">
+        <item>Chiều rồi, mệt thì nghỉ một chút. %1$s cũng đang nhớ bạn đấy 💭</item>
+        <item>Giờ này làm gì thế? Hỏi %1$s xem ngày hôm nay thế nào.</item>
+        <item>Còn vài tiếng nữa là gặp lại. Cố lên nhé 💪</item>
+        <item>Một ly trà chiều và một tin nhắn cho %1$s, hợp lắm đó 🍵</item>
+        <item>Nắng chiều đẹp thật. Muốn cùng %1$s đi dạo một vòng không? 🌇</item>
+    </string-array>
+    <string-array name="slot_evening">
+        <item>Tối rồi! Hỏi %1$s hôm nay có chuyện gì vui không nào 🌆</item>
+        <item>Cùng ăn tối, dù ở gần hay xa, nhớ kể cho nhau nghe nhé 🍽️</item>
+        <item>Tối nay dành cho %1$s ít nhất một cuộc trò chuyện thật lòng.</item>
+        <item>Về đến nhà thì nhắn cho %1$s biết bạn đã an toàn nhé 🏠</item>
+        <item>Một buổi tối cùng %1$s, dù chỉ xem phim hay ngồi im, cũng đáng giá 🎬</item>
+        <item>Hôm nay có điều gì khiến bạn muốn kể ngay cho %1$s? Kể đi nào!</item>
+    </string-array>
+    <string-array name="slot_night">
+        <item>Khuya rồi. Chúc %1$s ngủ ngon và mơ thấy bạn 🌙</item>
+        <item>Đặt điện thoại xuống thôi, nhưng nhớ nhắn “ngủ ngon” cho %1$s trước đã 😴</item>
+        <item>Hôm nay đã cố gắng nhiều rồi. Nghỉ ngơi nhé, mai lại yêu tiếp ✨</item>
+        <item>Ngủ ngon nhé. Hẹn gặp %1$s trong giấc mơ đẹp 💤</item>
+        <item>Trước khi ngủ, nghĩ về một điều bạn biết ơn ở %1$s nhé 🌟</item>
+        <item>Còn thức hả? Nhớ %1$s thì nhắn đi, đừng giấu trong lòng 💌</item>
+    </string-array>
+    <string-array name="wk_mon">
+        <item>Thứ Hai rồi! Mở đầu tuần bằng một tin nhắn ngọt cho %1$s nhé 💪</item>
+        <item>Tuần mới, cùng %1$s đặt một mục tiêu nhỏ để cùng cố gắng.</item>
+        <item>Thứ Hai dễ chịu hơn nhiều khi nghĩ đến %1$s 😌</item>
+    </string-array>
+    <string-array name="wk_tue">
+        <item>Thứ Ba rồi. Hỏi %1$s xem tuần này có gì cần giúp không nhé.</item>
+        <item>Tuần mới chỉ vừa bắt đầu, cùng %1$s cố lên nhé.</item>
+        <item>Thứ Ba nhẹ nhàng, hãy nói với %1$s một lời cảm ơn.</item>
+    </string-array>
+    <string-array name="wk_wed">
+        <item>Thứ Tư rồi, đi được nửa tuần! Thưởng cho %1$s và bạn một món ngon nhé 🍰</item>
+        <item>Giữa tuần dễ mệt. Ôm %1$s một cái cho lại sức.</item>
+        <item>Thứ Tư: gửi cho %1$s một meme thật hợp gu nhé 😂</item>
+    </string-array>
+    <string-array name="wk_thu">
+        <item>Thứ Năm rồi, sắp đến cuối tuần. Cùng %1$s lên kế hoạch hẹn hò nhé 🗓️</item>
+        <item>Thứ Năm, nhớ nhắc nhau đừng thức khuya nhé.</item>
+        <item>Còn hai ngày nữa là cuối tuần, hỏi %1$s muốn đi đâu nào.</item>
+    </string-array>
+    <string-array name="wk_fri">
+        <item>Thứ Sáu rồi! Tối nay làm gì đó thật đặc biệt cùng %1$s đi 🎉</item>
+        <item>Thứ Sáu vui vẻ! Hẹn %1$s một buổi tối không công việc nhé.</item>
+        <item>Cuối tuần sắp đến, chuẩn bị một bất ngờ nhỏ cho %1$s nào 🎁</item>
+    </string-array>
+    <string-array name="wk_sat">
+        <item>Thứ Bảy rồi, ngủ nướng cùng nhau hay đi chơi đều vui 🛋️</item>
+        <item>Cuối tuần của bạn và %1$s: một buổi dạo chơi không cần lịch trình nhé.</item>
+        <item>Thứ Bảy này hãy làm điều bạn và %1$s luôn nói “để hôm nào” 😄</item>
+    </string-array>
+    <string-array name="wk_sun">
+        <item>Chủ Nhật nhẹ nhàng. Dọn nhà, nấu ăn, xem phim cùng %1$s nhé 🍿</item>
+        <item>Chủ Nhật rồi. Cảm ơn %1$s vì một tuần đã đi cùng nhau.</item>
+        <item>Chủ Nhật, cùng %1$s nhìn lại những điều vui trong tuần 🌤️</item>
+    </string-array>
+    <string-array name="streak_pending">
+        <item>🔥 Chuỗi %1$d ngày đang chờ bạn. Điểm danh hôm nay để giữ lửa nhé!</item>
+        <item>Ngọn lửa %1$d ngày chưa được thêm củi hôm nay. Chạm điểm danh nào 🔥</item>
+        <item>Đừng để chuỗi %1$d ngày tắt giữa chừng, chỉ cần một chạm thôi!</item>
+        <item>🔥 %1$d ngày liền rồi, hôm nay đừng bỏ lỡ nhé. %2$s cũng đang chờ đó.</item>
+        <item>Giữ lửa với %2$s thêm một ngày nữa nhé. Điểm danh ngay 🔥</item>
+        <item>Chuỗi %1$d ngày là công sức của hai người. Điểm danh để giữ nó nhé 💪</item>
+        <item>Hôm nay chưa điểm danh đó! Lửa %1$d ngày sắp nguội rồi 🥺</item>
+        <item>Một chạm nhỏ, giữ lại cả %1$d ngày yêu thương. Điểm danh thôi 🔥</item>
+    </string-array>
+    <string-array name="streak_done">
+        <item>🔥 %1$d ngày liên tiếp! Cứ thế giữ lửa với %2$s nhé.</item>
+        <item>Điểm danh xong rồi! Chuỗi %1$d ngày vẫn đang cháy rực 🔥</item>
+        <item>Giỏi lắm! %1$d ngày liên tục rồi. Mai quay lại nhé 💗</item>
+        <item>Hôm nay đã giữ lửa xong. Giờ thì dành thời gian cho %2$s thôi 💗</item>
+        <item>Chuỗi %1$d ngày, mỗi ngày một chút yêu thương, mãi không nguội 🔥</item>
+        <item>🔥 x%1$d! Lửa tình yêu của bạn và %2$s đang rất ấm.</item>
+        <item>Hôm nay xong rồi, mai gặp lại. Kỷ lục của bạn là %3$d ngày 🏆</item>
+        <item>Bền bỉ ghê! %1$d ngày liền không bỏ buổi nào 🥰</item>
+        <item>Ngọn lửa %1$d ngày vẫn sáng. Cảm ơn bạn đã luôn nhớ đến %2$s 💞</item>
+        <item>Thêm một ngày trong chuỗi %1$d, thêm một ngày ngọt ngào bên %2$s 🍯</item>
+    </string-array>
+    <string-array name="streak_first">
+        <item>🔥 Ngọn lửa đầu tiên đã được nhóm lên! Mai quay lại để thành 2 ngày nhé.</item>
+        <item>Ngày đầu của chuỗi mới. Cùng %2$s giữ lửa thật lâu nhé 💗</item>
+        <item>Bắt đầu rồi! Điểm danh mỗi ngày, chuỗi sẽ cứ thế dài ra 🔥</item>
+        <item>Một khởi đầu đẹp. Hẹn bạn ngày mai để chuỗi thành 2 🌱</item>
+    </string-array>
+    <string-array name="streak_broken">
+        <item>Chuỗi cũ đã nghỉ, kỷ lục của bạn là %3$d ngày. Bắt đầu lại hôm nay nhé 🔥</item>
+        <item>Lửa tắt thì nhóm lại thôi. Điểm danh hôm nay để làm chuỗi mới 💪</item>
+        <item>Không sao đâu, ai cũng có hôm bận. Quay lại với %2$s nào 🤍</item>
+        <item>Kỷ lục %3$d ngày vẫn đang chờ bạn phá. Bắt đầu lại từ hôm nay nhé 🏆</item>
+        <item>Một que diêm nhỏ là đủ nhóm lại ngọn lửa. Điểm danh thôi 🔥</item>
+        <item>Hôm nay là ngày đẹp để bắt đầu một chuỗi mới cùng %2$s 🌷</item>
+    </string-array>
+    <string-array name="streak_none">
+        <item>Điểm danh mỗi ngày để nhóm lên ngọn lửa tình yêu 🔥</item>
+        <item>Chạm điểm danh hôm nay, bắt đầu chuỗi ngày yêu đầu tiên của bạn nhé 🔥</item>
+        <item>Mỗi ngày ghé qua một lần, chuỗi lửa sẽ lớn dần cùng tình yêu của hai bạn 💗</item>
+        <item>Thử thách nhỏ: điểm danh liên tục 7 ngày, bạn có dám không? 🔥</item>
+    </string-array>
+    <string-array name="streak_ms">
+        <item>🔥 Chuỗi %1$d ngày! Bạn thật kiên trì, và %2$s thật may mắn 💖</item>
+        <item>Mốc %1$d ngày liên tiếp! Ngọn lửa này xứng đáng được ăn mừng 🎉</item>
+        <item>Wow, %1$d ngày không bỏ buổi nào! Thưởng cho cả hai một bữa ngon nhé 🍰</item>
+        <item>Chuỗi %1$d ngày: một con số đẹp cho một tình yêu đẹp 🔥</item>
+        <item>Đã %1$d ngày liên tục giữ lửa. Nhắn cho %2$s: “cảm ơn vì luôn ở đây” 💌</item>
+        <item>Mốc %1$d ngày! Chụp màn hình này gửi cho %2$s nhé 📸</item>
+    </string-array>
+</resources>

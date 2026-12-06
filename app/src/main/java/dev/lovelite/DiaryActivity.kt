@@ -1,17 +1,15 @@
 package dev.lovelite
 
-import android.app.AlertDialog
-import android.content.Context
 import android.os.Bundle
-import android.text.InputType
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.BaseAdapter
 import android.widget.EditText
-import android.widget.LinearLayout
 import android.widget.ListView
 import android.widget.TextView
+import com.google.android.material.appbar.MaterialToolbar
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import java.time.LocalDate
 
 class DiaryActivity : BaseActivity() {
@@ -33,12 +31,11 @@ class DiaryActivity : BaseActivity() {
     override fun onCreate(s: Bundle?) {
         super.onCreate(s)
         setContentView(R.layout.activity_diary)
-        findViewById<TextView>(R.id.tb_title).setText(R.string.diary_title)
-        findViewById<View>(R.id.tb_back).setOnClickListener { finish() }
-        findViewById<TextView>(R.id.tb_action).apply {
-            setText(R.string.add); visibility = View.VISIBLE
-            setOnClickListener { edit(-1) }
+        findViewById<MaterialToolbar>(R.id.toolbar).apply {
+            setTitle(R.string.diary_title)
+            setNavigationOnClickListener { finish() }
         }
+        findViewById<View>(R.id.fab_add).setOnClickListener { edit(-1) }
         lv = findViewById(R.id.list)
         lv.adapter = Adapter()
         lv.setOnItemClickListener { _, _, i, _ -> edit(i) }
@@ -59,16 +56,12 @@ class DiaryActivity : BaseActivity() {
     override fun onPause() { super.onPause(); Guard.touch() }
 
     private fun edit(i: Int) {
-        val et = EditText(this).apply {
-            hint = getString(R.string.diary_hint)
-            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_MULTI_LINE or InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
-            minLines = 4
-            gravity = android.view.Gravity.TOP
-            if (i >= 0) setText(list[i].text)
-        }
-        val box = LinearLayout(this).apply { setPadding(dp(20), dp(8), dp(20), 0); addView(et, LinearLayout.LayoutParams(-1, -2)) }
-        val b = AlertDialog.Builder(this)
-            .setView(box)
+        val v = layoutInflater.inflate(R.layout.dialog_diary, null)
+        val et = v.findViewById<EditText>(R.id.d_input)
+        if (i >= 0) et.setText(list[i].text)
+        val b = MaterialAlertDialogBuilder(this)
+            .setTitle(if (i >= 0) R.string.diary_edit else R.string.diary_new)
+            .setView(v)
             .setPositiveButton(android.R.string.ok) { _, _ ->
                 val t = et.text.toString().trim()
                 if (t.isNotEmpty()) {

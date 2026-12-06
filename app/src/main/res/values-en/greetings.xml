@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streak_title">🔥 %1$d-day streak</string>
+    <string name="sp_streak_title">🔥 %1$d-day streak milestone!</string>
+    <string name="streak_ms_7">🔥 One full week in a row! The flame has really caught, keep it for another week.</string>
+    <string name="streak_ms_30">🔥 30 days straight, a whole month without missing one! Amazing 🏆</string>
+    <string name="streak_ms_100">🔥 100 days in a row! Hardly anyone does this. What a beautiful love 💯</string>
+    <string name="streak_ms_365">🔥 A whole year without a break! This flame is unstoppable 👑</string>
+    <string name="hol_valentine_t">Sweet Valentine 💘</string>
+    <string name="hol_valentine">Happy Valentine\'s Day! Today is the day to show %1$s how much you love them 🌹</string>
+    <string name="hol_white_t">White Day 🤍</string>
+    <string name="hol_white">White Day: return a gift and a loving word to %1$s 🍫</string>
+    <string name="hol_women_intl_t">International Women\'s Day 🌷</string>
+    <string name="hol_women_vn_t">Vietnamese Women\'s Day 💐</string>
+    <string name="hol_women_partner">Happy %2$s! A flower and a thank you for %1$s will make the day brighter 🌷</string>
+    <string name="hol_women_self">Happy %2$s! Today you deserve to be loved and spoiled a lot 💐</string>
+    <string name="hol_xmas_eve_t">Christmas Eve 🎄</string>
+    <string name="hol_xmas_eve">It is Christmas Eve! Stroll the streets with %1$s, enjoy the lights and sip something warm 🎄</string>
+    <string name="hol_xmas_t">Merry Christmas 🎅</string>
+    <string name="hol_xmas">Merry Christmas! Thank you for being each other\'s best gift every year 🎁</string>
+    <string name="hol_nye_t">New Year\'s Eve 🎆</string>
+    <string name="hol_nye">The year is ending. Thank you %1$s for walking all of it with you. Let us do the next one too 🥂</string>
+    <string name="hol_newyear_t">Happy New Year ✨</string>
+    <string name="hol_newyear">Happy New Year! Wishing you and %1$s health, peace and plenty of love 🎊</string>
+    <string name="hol_tet_t">Lunar New Year 🧧</string>
+    <string name="hol_tet">Happy Lunar New Year! Wishing you and %1$s a year of luck and many more years together 🧧</string>
+    <string name="sp_days_520">Day 520 together! In Chinese this number sounds like “I love you” 💕</string>
+    <string name="sp_days_1314">Day 1314! In Chinese this number means “for a lifetime” 💍</string>
+    <string name="sp_tomorrow">Tomorrow marks %1$d days together! Prepare something lovely 🎈</string>
+    <string-array name="t_morning">
+        <item>Good morning, %1$s! ☀️</item>
+        <item>Rise and shine, %1$s!</item>
+        <item>Morning, %1$s!</item>
+    </string-array>
+    <string-array name="t_noon">
+        <item>Good noon, %1$s!</item>
+        <item>Lunchtime, %1$s!</item>
+        <item>Happy midday, %1$s!</item>
+    </string-array>
+    <string-array name="t_afternoon">
+        <item>Good afternoon, %1$s!</item>
+        <item>Hey %1$s, it is afternoon!</item>
+        <item>Gentle afternoon, %1$s!</item>
+    </string-array>
+    <string-array name="t_evening">
+        <item>Good evening, %1$s!</item>
+        <item>Evening, %1$s!</item>
+        <item>Cosy evening, %1$s!</item>
+    </string-array>
+    <string-array name="t_night">
+        <item>It is late, sleep well %1$s!</item>
+        <item>Peaceful night, %1$s 🌙</item>
+        <item>Still awake, %1$s?</item>
+    </string-array>
+    <string-array name="daily_msgs">
+        <item>Send %1$s a sweet message today 💌</item>
+        <item>Love is walking through ordinary days together and making them special.</item>
+        <item>Give %1$s a big warm hug today 🤗</item>
+        <item>Thank you for always being loving and patient. Tell %1$s so today.</item>
+        <item>Do not forget to ask %1$s how the day went.</item>
+        <item>Every day with %1$s is a day worth remembering.</item>
+        <item>Do one small lovely thing with %1$s today: a meal, a walk.</item>
+        <item>The best love is when two people grow together.</item>
+        <item>Have you said something loving to %1$s today?</item>
+        <item>Wishing you a gentle day, with %1$s by your side.</item>
+        <item>One small message can keep %1$s smiling all day.</item>
+        <item>Listen to %1$s slowly and closely, that is also a way to love.</item>
+        <item>Love does not have to be big, only steady every day.</item>
+        <item>Compliment %1$s on the thing you find most lovable today.</item>
+        <item>Going slowly is fine, as long as you go the same way.</item>
+        <item>Take a photo together today so you can remember it later 📸</item>
+        <item>Arguments happen, just make up before bedtime.</item>
+        <item>What are three things you are grateful for about %1$s today?</item>
+        <item>With %1$s, an ordinary day becomes a beautiful one.</item>
+        <item>Plan a quiet, relaxing evening with %1$s tonight.</item>
+        <item>Drink water, eat well, and remind %1$s to do the same 💧</item>
+        <item>Every day adds a lovely page to your story together.</item>
+        <item>A tiny surprise today: leave a note where %1$s will find it.</item>
+        <item>Laugh a lot with %1$s today!</item>
+        <item>Send %1$s the song you think of whenever you miss each other 🎧</item>
+        <item>Cook something for %1$s today. If it turns out bad, it still counts 🍳</item>
+        <item>Hold %1$s\'s hand a few seconds longer today 🤝</item>
+        <item>Tell %1$s what you remember most about the first time you met.</item>
+        <item>Think of one tiny thing about %1$s that only you have noticed 💭</item>
+        <item>Do not wait for a special occasion. A flower or a sweet is enough today 🌷</item>
+        <item>A short call this evening can warm up the whole day for %1$s 📞</item>
+        <item>Being loved by %1$s is one of the luckiest things in your life.</item>
+        <item>Invite %1$s to a place you have never tried before 🍜</item>
+        <item>Make a list of places you want to go together. Where is first?</item>
+        <item>Text %1$s: “missing you” and wait for the reaction 😚</item>
+        <item>Thank %1$s for yesterday, and for all the days before 💕</item>
+        <item>Hug %1$s from behind today. It is a lovely surprise!</item>
+        <item>Look through your old photos together tonight, you will laugh a lot 📷</item>
+        <item>When %1$s is tired, quietly sitting beside them is comfort enough.</item>
+        <item>If something still feels unresolved, say sorry first. Love is bigger than pride 🤍</item>
+        <item>Try a new nickname for %1$s today and see if it sticks 🐻</item>
+        <item>Set one small goal together this month: saving, exercise or reading.</item>
+        <item>What did %1$s do today that made you proud? Tell them.</item>
+        <item>Buy the thing %1$s likes, for no reason at all 🧋</item>
+        <item>Put the phone away for half an hour and just talk to %1$s 📵</item>
+        <item>A kiss on the forehead says more than a thousand words.</item>
+        <item>You do not have to be identical, only to keep choosing each other.</item>
+        <item>Ask %1$s what made them happiest this week 💞</item>
+        <item>Wake up ten minutes earlier and have breakfast with %1$s 🥐</item>
+        <item>Keeping a small promise is a big way to love.</item>
+        <item>Stand next to %1$s for a while today, no words needed.</item>
+        <item>Send %1$s a photo you just took with “thinking of you” ✨</item>
+        <item>Lasting love is choosing each other again, every day.</item>
+        <item>Tell %1$s a cute little secret of yours 🤫</item>
+        <item>Plan a date, even if it is just iced tea on the sidewalk 🧊</item>
+        <item>Wishing %1$s only sweet things today. You already have %1$s, after all 😌</item>
+        <item>“Thank you” and “sorry” at the right moment keep the spark alive the longest.</item>
+        <item>Share one song, one earbud each 🎶</item>
+        <item>Write down one moment from today in your shared diary 📖</item>
+        <item>Love %1$s a little more today than yesterday, and keep doing it.</item>
+    </string-array>
+    <string-array name="slot_morning">
+        <item>Awake already? Send %1$s a good morning message ☀️</item>
+        <item>New day, new energy. Wishing you and %1$s a gentle day.</item>
+        <item>Drink a glass of warm water, then text %1$s “good morning” 💧</item>
+        <item>The best mornings start with thinking of %1$s.</item>
+        <item>Today will be fine. Having %1$s by your side is enough ☕</item>
+        <item>Wishing %1$s a full breakfast and a happy workday 🥐</item>
+    </string-array>
+    <string-array name="slot_noon">
+        <item>Had lunch yet? Check in on %1$s 🍚</item>
+        <item>Take a short break and text %1$s a few words.</item>
+        <item>It is hot out there. Drink water and remind %1$s too 🥤</item>
+        <item>A midday message makes the whole afternoon brighter.</item>
+        <item>Eat well so you have the energy to keep loving 😋</item>
+    </string-array>
+    <string-array name="slot_afternoon">
+        <item>Afternoon already. Tired? Rest a little. %1$s is thinking of you too 💭</item>
+        <item>What are you up to? Ask %1$s how the day is going.</item>
+        <item>A few more hours until you meet again. You can do it 💪</item>
+        <item>An afternoon tea and a message to %1$s go well together 🍵</item>
+        <item>Lovely afternoon light. Want to take a walk with %1$s? 🌇</item>
+    </string-array>
+    <string-array name="slot_evening">
+        <item>Evening! Ask %1$s if anything fun happened today 🌆</item>
+        <item>Have dinner together, near or far, and share your day 🍽️</item>
+        <item>Give %1$s at least one honest conversation tonight.</item>
+        <item>Once you are home, let %1$s know you arrived safely 🏠</item>
+        <item>An evening with %1$s, even just a movie or silence, is worth it 🎬</item>
+        <item>Something you want to tell %1$s right away today? Go ahead!</item>
+    </string-array>
+    <string-array name="slot_night">
+        <item>It is late. Sleep well, %1$s, and dream of you 🌙</item>
+        <item>Put the phone down, but text %1$s “good night” first 😴</item>
+        <item>You tried hard today. Rest up, we love again tomorrow ✨</item>
+        <item>Sleep tight. See %1$s in a sweet dream 💤</item>
+        <item>Before sleep, think of one thing you are grateful for about %1$s 🌟</item>
+        <item>Still awake? If you miss %1$s, say so, do not keep it inside 💌</item>
+    </string-array>
+    <string-array name="wk_mon">
+        <item>It is Monday! Start the week with a sweet message to %1$s 💪</item>
+        <item>New week: set one small goal with %1$s.</item>
+        <item>Mondays feel easier when you think of %1$s 😌</item>
+    </string-array>
+    <string-array name="wk_tue">
+        <item>It is Tuesday. Ask %1$s if they need a hand this week.</item>
+        <item>The week has just begun, keep going with %1$s.</item>
+        <item>A gentle Tuesday: say thank you to %1$s.</item>
+    </string-array>
+    <string-array name="wk_wed">
+        <item>Wednesday, halfway there! Treat you and %1$s to something tasty 🍰</item>
+        <item>Midweek is tiring. Give %1$s a hug to recharge.</item>
+        <item>Wednesday: send %1$s a meme they will love 😂</item>
+    </string-array>
+    <string-array name="wk_thu">
+        <item>Thursday, the weekend is near. Plan a date with %1$s 🗓️</item>
+        <item>Thursday: remind each other not to stay up late.</item>
+        <item>Two more days to the weekend. Ask %1$s where to go.</item>
+    </string-array>
+    <string-array name="wk_fri">
+        <item>It is Friday! Do something special with %1$s tonight 🎉</item>
+        <item>Happy Friday! Book a work-free evening with %1$s.</item>
+        <item>The weekend is coming, prepare a tiny surprise for %1$s 🎁</item>
+    </string-array>
+    <string-array name="wk_sat">
+        <item>Saturday: sleeping in together or going out, both are good 🛋️</item>
+        <item>Your weekend with %1$s: a walk with no schedule.</item>
+        <item>This Saturday, do the thing you and %1$s always say “some day” about 😄</item>
+    </string-array>
+    <string-array name="wk_sun">
+        <item>A gentle Sunday. Tidy up, cook and watch a movie with %1$s 🍿</item>
+        <item>It is Sunday. Thank %1$s for another week together.</item>
+        <item>Sunday: look back on the week\'s happy moments with %1$s 🌤️</item>
+    </string-array>
+    <string-array name="streak_pending">
+        <item>🔥 Your %1$d-day streak is waiting. Check in today to keep the flame alive!</item>
+        <item>Your %1$d-day flame needs fuel today. Tap check-in 🔥</item>
+        <item>Do not let a %1$d-day streak die halfway. It only takes one tap!</item>
+        <item>🔥 %1$d days in a row, do not miss today. %2$s is waiting too.</item>
+        <item>Keep the fire going with %2$s for one more day. Check in now 🔥</item>
+        <item>A %1$d-day streak took two of you. Check in to keep it 💪</item>
+        <item>You have not checked in today! The %1$d-day flame is cooling 🥺</item>
+        <item>One small tap keeps %1$d days of love. Check in 🔥</item>
+    </string-array>
+    <string-array name="streak_done">
+        <item>🔥 %1$d days in a row! Keep the fire going with %2$s.</item>
+        <item>Checked in! Your %1$d-day streak is blazing 🔥</item>
+        <item>Well done! %1$d days straight. See you tomorrow 💗</item>
+        <item>Flame kept for today. Now spend time with %2$s 💗</item>
+        <item>A %1$d-day streak, a little love every day, never going out 🔥</item>
+        <item>🔥 x%1$d! The love between you and %2$s is nice and warm.</item>
+        <item>Done for today, see you tomorrow. Your record is %3$d days 🏆</item>
+        <item>So steady! %1$d days without missing one 🥰</item>
+        <item>The %1$d-day flame is still bright. Thank you for always thinking of %2$s 💞</item>
+        <item>One more day in a %1$d-day streak, one more sweet day with %2$s 🍯</item>
+    </string-array>
+    <string-array name="streak_first">
+        <item>🔥 The first flame is lit! Come back tomorrow to make it 2 days.</item>
+        <item>Day one of a new streak. Keep the fire going with %2$s 💗</item>
+        <item>You have started! Check in daily and the streak keeps growing 🔥</item>
+        <item>A lovely start. See you tomorrow to make it 2 🌱</item>
+    </string-array>
+    <string-array name="streak_broken">
+        <item>The old streak rested, your record is %3$d days. Start again today 🔥</item>
+        <item>A flame that goes out can be lit again. Check in to start a new streak 💪</item>
+        <item>It is okay, everyone has a busy day. Come back to %2$s 🤍</item>
+        <item>Your %3$d-day record is waiting to be beaten. Start again today 🏆</item>
+        <item>One small match is enough to relight the fire. Check in 🔥</item>
+        <item>Today is a lovely day to start a new streak with %2$s 🌷</item>
+    </string-array>
+    <string-array name="streak_none">
+        <item>Check in every day to light the flame of your love 🔥</item>
+        <item>Tap check-in today to start your first love streak 🔥</item>
+        <item>Drop by once a day and your streak will grow with your love 💗</item>
+        <item>Little challenge: check in 7 days in a row, do you dare? 🔥</item>
+    </string-array>
+    <string-array name="streak_ms">
+        <item>🔥 %1$d-day streak! You are so persistent, and %2$s is so lucky 💖</item>
+        <item>%1$d days in a row! This flame deserves a celebration 🎉</item>
+        <item>Wow, %1$d days without missing one! Treat you both to something tasty 🍰</item>
+        <item>A %1$d-day streak: a beautiful number for a beautiful love 🔥</item>
+        <item>%1$d days of keeping the fire going. Text %2$s: “thank you for always being here” 💌</item>
+        <item>%1$d-day milestone! Screenshot this and send it to %2$s 📸</item>
+    </string-array>
+</resources>

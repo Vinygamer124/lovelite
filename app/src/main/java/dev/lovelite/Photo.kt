@@ -68,14 +68,14 @@ object Photo {
     private fun load(f: File): Bitmap? =
         if (!f.exists()) null else BitmapFactory.decodeFile(f.path)
 
-    /** Ảnh tròn có viền trắng; nếu chưa có ảnh thì vẽ nền gradient theo giới tính + chữ cái đầu. */
-    fun circle(src: Bitmap?, size: Int, initial: String, gender: Int): Bitmap {
+    /** Ảnh tròn có viền (mặc định trắng, đổi được cho hợp nền); nếu chưa có ảnh thì vẽ nền gradient theo giới tính + chữ cái đầu. */
+    fun circle(src: Bitmap?, size: Int, initial: String, gender: Int, ringColor: Int = Color.WHITE): Bitmap {
         val out = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
         val cv = Canvas(out)
         val p = Paint(Paint.ANTI_ALIAS_FLAG)
         val ring = size * 0.045f
         val cx = size / 2f
-        p.color = Color.WHITE
+        p.color = ringColor
         cv.drawCircle(cx, cx, cx, p)
         val r = cx - ring
         if (src != null) {

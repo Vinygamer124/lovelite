@@ -1,44 +1,54 @@
 package dev.lovelite
 
-import android.app.DatePickerDialog
 import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
 import android.view.View
-import android.widget.Button
-import android.widget.EditText
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
+import com.google.android.material.appbar.MaterialToolbar
+import com.google.android.material.button.MaterialButton
+import com.google.android.material.button.MaterialButtonToggleGroup
+import com.google.android.material.color.MaterialColors
+import com.google.android.material.datepicker.CalendarConstraints
+import com.google.android.material.datepicker.DateValidatorPointBackward
+import com.google.android.material.datepicker.MaterialDatePicker
+import com.google.android.material.textfield.TextInputEditText
+import com.google.android.material.textfield.TextInputLayout
+import java.time.Instant
 import java.time.LocalDate
+import java.time.ZoneOffset
+import com.google.android.material.R as MR
 
 /** Màn hình nhập thông tin hai người: ảnh đại diện, tên, giới tính, ngày sinh và ngày bắt đầu yêu. */
 class InfoActivity : BaseActivity() {
     private inner class Form(val i: Int, val root: View) {
         val avatar: ImageView = root.findViewById(R.id.f_avatar)
-        val name: EditText = root.findViewById(R.id.f_name)
-        val birthView: TextView = root.findViewById(R.id.f_birth)
-        val clear: View = root.findViewById(R.id.f_birth_clear)
+        val name: TextInputEditText = root.findViewById(R.id.f_name)
+        val birthEdit: TextInputEditText = root.findViewById(R.id.f_birth)
+        val birthTil: TextInputLayout = root.findViewById(R.id.f_birth_til)
         val hint: TextView = root.findViewById(R.id.f_hint)
-        val seg = listOf(1 to R.id.g_male, 2 to R.id.g_female, 3 to R.id.g_other)
-            .map { (g, id) -> g to root.findViewById<TextView>(id) }
+        val group: MaterialButtonToggleGroup = root.findViewById(R.id.f_gender)
+        val genderIds = listOf(1 to R.id.g_male, 2 to R.id.g_female, 3 to R.id.g_other)
         var gender = 0
         var birth: LocalDate? = null
+        var syncing = false
 
         fun show() {
             val p = Person(name.text.toString(), gender, birth)
-            avatar.setImageBitmap(Photo.circle(Photo.loadAvatar(this@InfoActivity, i), dp(96), Info.initial(p), gender))
-            birthView.text = birth?.format(Milestones.fmt) ?: getString(R.string.pick_birth)
-            birthView.setTextColor(getColor(if (birth == null) R.color.ink_soft else R.color.ink))
-            clear.visibility = if (birth == null) View.GONE else View.VISIBLE
+            val ring = MaterialColors.getColor(this@InfoActivity, MR.attr.colorSurfaceContainerLow, Color.WHITE)
+            avatar.setImageBitmap(Photo.circle(Photo.loadAvatar(this@InfoActivity, i), dp(96), Info.initial(p), gender, ring))
+            birthEdit.setText(birth?.format(Milestones.fmt) ?: "")
+            birthTil.setEndIconDrawable(if (birth == null) R.drawable.ic_event else R.drawable.ic_close)
             val h = listOf(Info.meta(this@InfoActivity, p.copy(gender = 0)), Info.zodiac(this@InfoActivity, p))
                 .filter { it.isNotEmpty() }.joinToString(" · ")
             hint.text = h
             hint.visibility = if (h.isEmpty()) View.GONE else View.VISIBLE
-            for ((g, tv) in seg) {
-                tv.isSelected = g == gender
-                tv.setTextColor(if (g == gender) Color.WHITE else getColor(R.color.rose_dark))
-            }
+            syncing = true
+            val id = genderIds.firstOrNull { it.first == gender }?.second
+            if (id == null) group.clearChecked() else group.check(id)
+            syncing = false
         }
     }
 
@@ -48,8 +58,10 @@ class InfoActivity : BaseActivity() {
     override fun onCreate(s: Bundle?) {
         super.onCreate(s)
         setContentView(R.layout.activity_info)
-        findViewById<TextView>(R.id.tb_title).setText(R.string.edit_info)
-        findViewById<View>(R.id.tb_back).setOnClickListener { finish() }
+        findViewById<MaterialToolbar>(R.id.toolbar).apply {
+            setTitle(R.string.edit_info)
+            setNavigationOnClickListener { finish() }
+        }
 
         val host = findViewById<LinearLayout>(R.id.forms)
         for (i in 0..1) {
@@ -72,25 +84,29 @@ class InfoActivity : BaseActivity() {
                 override fun onTextChanged(a: CharSequence?, b: Int, c: Int, d: Int) {}
                 override fun afterTextChanged(e: android.text.Editable?) { if (Store.avatarMissing(this@InfoActivity, i)) f.show() }
             })
-            f.birthView.setOnClickListener {
-                pickDate(f.birth ?: LocalDate.of(2000, 1, 1), true) { f.birth = it; f.show() }
+            val pickBirth = { pickDate(f.birth ?: LocalDate.of(2000, 1, 1), true) { f.birth = it; f.show() } }
+            f.birthEdit.setOnClickListener { pickBirth() }
+            f.birthTil.setEndIconOnClickListener { if (f.birth == null) pickBirth() else { f.birth = null; f.show() } }
+            f.group.addOnButtonCheckedListener { _, id, checked ->
+                if (f.syncing) return@addOnButtonCheckedListener
+                val g = f.genderIds.firstOrNull { it.second == id }?.first ?: 0
+                if (checked) f.gender = g else if (f.gender == g) f.gender = 0
+                f.show()
             }
-            f.clear.setOnClickListener { f.birth = null; f.show() }
-            for ((g, tv) in f.seg) tv.setOnClickListener { f.gender = if (f.gender == g) 0 else g; f.show() }
             f.show()
             forms += f
         }
 
         start = Store.start(this)
-        val sv = findViewById<TextView>(R.id.f_start)
-        fun showStart() {
-            sv.text = start?.format(Milestones.fmt) ?: getString(R.string.pick_date)
-            sv.setTextColor(getColor(if (start == null) R.color.ink_soft else R.color.ink))
-        }
+        val sv = findViewById<TextInputEditText>(R.id.f_start)
+        val til = findViewById<TextInputLayout>(R.id.til_start)
+        fun showStart() { sv.setText(start?.format(Milestones.fmt) ?: "") }
         showStart()
-        sv.setOnClickListener { pickDate(start ?: LocalDate.now(), false) { start = it; showStart() } }
+        val pickStart = { pickDate(start ?: LocalDate.now(), false) { start = it; showStart() } }
+        sv.setOnClickListener { pickStart() }
+        til.setEndIconOnClickListener { pickStart() }
 
-        findViewById<Button>(R.id.btn_save).setOnClickListener {
+        findViewById<MaterialButton>(R.id.btn_save).setOnClickListener {
             val ps = forms.map { Person(it.name.text.toString().trim(), it.gender, it.birth) }
             Store.saveInfo(this, ps[0], ps[1], start)
             toast(R.string.saved)
@@ -106,9 +122,17 @@ class InfoActivity : BaseActivity() {
     override fun onPause() { super.onPause(); Guard.touch() }
 
     private fun pickDate(cur: LocalDate, past: Boolean, done: (LocalDate) -> Unit) {
-        val d = DatePickerDialog(this, { _, y, m, day -> done(LocalDate.of(y, m + 1, day)) }, cur.year, cur.monthValue - 1, cur.dayOfMonth)
-        if (past) d.datePicker.maxDate = System.currentTimeMillis()
-        d.show()
+        val constraints = CalendarConstraints.Builder().apply {
+            if (past) setValidator(DateValidatorPointBackward.now())
+        }.build()
+        val picker = MaterialDatePicker.Builder.datePicker()
+            .setSelection(cur.atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli())
+            .setCalendarConstraints(constraints)
+            .build()
+        picker.addOnPositiveButtonClickListener { ms ->
+            done(Instant.ofEpochMilli(ms).atZone(ZoneOffset.UTC).toLocalDate())
+        }
+        picker.show(supportFragmentManager, "date")
     }
 
     @Deprecated("Deprecated in Java")

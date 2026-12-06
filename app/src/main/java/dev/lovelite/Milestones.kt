@@ -5,7 +5,15 @@ import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.time.temporal.ChronoUnit
 
-data class Upcoming(val date: LocalDate, val label: String, val whenText: String, val birthday: Boolean)
+/** span: số ngày của "quãng" dẫn tới mốc này (để vẽ vòng tiến độ trên widget); left: số ngày còn lại. */
+data class Upcoming(
+    val date: LocalDate,
+    val label: String,
+    val whenText: String,
+    val birthday: Boolean,
+    val span: Int = 365,
+    val left: Int = 0,
+)
 
 object Milestones {
     val fmt: DateTimeFormatter = DateTimeFormatter.ofPattern("dd/MM/yyyy")
@@ -34,7 +42,7 @@ object Milestones {
             var n = 100
             while (n <= 36500) {
                 val d = start.plusDays((n - 1).toLong())
-                if (!d.isBefore(today)) items += Upcoming(d, c.resources.getQuantityString(R.plurals.m_days, n, n), "", false)
+                if (!d.isBefore(today)) items += Upcoming(d, c.resources.getQuantityString(R.plurals.m_days, n, n), "", false, if (n <= 1000) 100 else 500)
                 n += if (n < 1000) 100 else 500
             }
             for (y in 1..100) {
@@ -47,6 +55,8 @@ object Milestones {
             val d = nextBirthday(b, today)
             items += Upcoming(d, c.getString(R.string.birthday_of, Info.ref(c, i, p), d.year - b.year), "", true)
         }
-        return items.sortedBy { it.date }.take(max).map { it.copy(whenText = whenText(c, it.date, today)) }
+        return items.sortedBy { it.date }.take(max).map {
+            it.copy(whenText = whenText(c, it.date, today), left = ChronoUnit.DAYS.between(today, it.date).toInt())
+        }
     }
 }

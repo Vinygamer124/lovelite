@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Love Days Lite</string>
-    <string name="widget_wide">Love counter (4x2)</string>
-    <string name="widget_small">Love counter (2x2)</string>
 
     <string name="you_default">You</string>
     <string name="partner_default">Partner</string>
@@ -47,7 +45,6 @@
     <string name="lang_title">Language</string>
     <string name="lang_vi">Tiếng Việt</string>
     <string name="lang_en">English</string>
-    <string name="widget_photo">Use photo as widget background</string>
 
     <string name="diary_title">Diary</string>
     <string name="diary_empty">No memories yet.\nWrite the first one!</string>
@@ -90,11 +87,6 @@
         <item>Sagittarius</item>
     </string-array>
 
-    <string name="greet_morning">Good morning, %1$s!</string>
-    <string name="greet_noon">Good noon, %1$s!</string>
-    <string name="greet_afternoon">Good afternoon, %1$s!</string>
-    <string name="greet_evening">Good evening, %1$s!</string>
-    <string name="greet_night">It is late, sleep well %1$s!</string>
     <string name="sp_title">Today is special</string>
     <string name="sp_soon_title">Something special is coming</string>
     <string name="sp_bday_self">Happy birthday, %1$s! Turning %2$d, may you have lots of health, joy and love 🎂</string>
@@ -107,30 +99,53 @@
     <string name="sp_month">Happy %1$d-month anniversary! Another sweet month together 💗</string>
     <string name="sp_days">%1$d days together! Every day with you is a gift 💖</string>
 
-    <string-array name="daily_msgs">
-        <item>Send %1$s a sweet message today 💌</item>
-        <item>Love is walking through ordinary days together and making them special.</item>
-        <item>Give %1$s a big warm hug today 🤗</item>
-        <item>Thank you for always being loving and patient. Tell %1$s so today.</item>
-        <item>Do not forget to ask %1$s how the day went.</item>
-        <item>Every day with %1$s is a day worth remembering.</item>
-        <item>Do one small lovely thing with %1$s today: a meal, a walk.</item>
-        <item>The best love is when two people grow together.</item>
-        <item>Have you said something loving to %1$s today?</item>
-        <item>Wishing you a gentle day, with %1$s by your side.</item>
-        <item>One small message can keep %1$s smiling all day.</item>
-        <item>Listen to %1$s slowly and closely, that is also a way to love.</item>
-        <item>Love does not have to be big, only steady every day.</item>
-        <item>Compliment %1$s on the thing you find most lovable today.</item>
-        <item>Going slowly is fine, as long as you go the same way.</item>
-        <item>Take a photo together today so you can remember it later 📸</item>
-        <item>Arguments happen, just make up before bedtime.</item>
-        <item>What are three things you are grateful for about %1$s today?</item>
-        <item>With %1$s, an ordinary day becomes a beautiful one.</item>
-        <item>Plan a quiet, relaxing evening with %1$s tonight.</item>
-        <item>Drink water, eat well, and remind %1$s to do the same 💧</item>
-        <item>Every day adds a lovely page to your story together.</item>
-        <item>A tiny surprise today: leave a note where %1$s will find it.</item>
-        <item>Laugh a lot with %1$s today!</item>
+
+    <string name="widget_wide">Couple (4x2)</string>
+    <string name="widget_small">Day counter (2x2)</string>
+    <string name="widget_streak">Streak 🔥 (4x2)</string>
+    <string name="widget_quote">Greeting (4x2)</string>
+    <string name="widget_countdown">Next milestone (2x2)</string>
+    <string name="widget_bar">Slim bar (4x1)</string>
+    <string name="widget_photo_frame">Photo frame (4x3)</string>
+    <string name="wdesc_wide">Both photos, days together, age, zodiac sign and a greeting.</string>
+    <string name="wdesc_small">A neat day counter in a small square.</string>
+    <string name="wdesc_streak">Your 🔥 streak, the week at a glance and a one-tap check-in.</string>
+    <string name="wdesc_quote">Today\'s greeting. Tap ↻ for another one.</string>
+    <string name="wdesc_countdown">A countdown ring to your next milestone or birthday.</string>
+    <string name="wdesc_bar">One slim row: photos, days and your 🔥 streak.</string>
+    <string name="wdesc_photo">A big photo with your days together.</string>
+    <string name="preview_msg">Send your love a sweet message today 💌</string>
+    <string name="streak_unit">day streak</string>
+    <string name="streak_unit_none">No streak yet</string>
+    <string name="streak_best_fmt">🏆 Best %1$d</string>
+    <string name="streak_btn">Check in 🔥</string>
+    <string name="streak_done_btn">✓ Done today</string>
+    <string name="unit_days">days</string>
+    <string name="streak_card_title">Streak</string>
+    <string name="btn_checkin">Check in today</string>
+    <string name="btn_checked">Checked in today</string>
+    <string name="checkin_ok">🔥 Checked in! %1$d-day streak</string>
+    <string name="greet_more">Another greeting</string>
+    <string name="section_widgets">Widgets</string>
+    <string name="row_add_widget">Add a home screen widget</string>
+    <string name="row_add_widget_sub">7 styles: couple, streak 🔥, greeting, photo frame...</string>
+    <string name="widget_pick_title">Choose a widget to add</string>
+    <string name="widget_pin_unsupported">Your launcher cannot add widgets automatically. Long-press the home screen, choose Widgets and look for Love Days Lite.</string>
+    <string name="row_widget_style">Widget style</string>
+    <string name="style_tonal">Soft pastel</string>
+    <string name="style_filled">Deep pink</string>
+    <string name="style_photo">Photo background</string>
+    <string name="gender">Gender</string>
+    <string name="diary_new">New memory</string>
+    <string name="diary_edit">Edit memory</string>
+    <string name="clear_date">Clear date</string>
+    <string-array name="week_short">
+        <item>M</item>
+        <item>T</item>
+        <item>W</item>
+        <item>T</item>
+        <item>F</item>
+        <item>S</item>
+        <item>S</item>
     </string-array>
 </resources>
